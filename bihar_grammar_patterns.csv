@@ -1,0 +1,100 @@
+id,pattern,feature_code,standard,bihari,romanized,notes
+1,PATTERN_हम,F8,मैं कल बाज़ार गया,हम कल बाजार गया,hum kal bazaar gaya,F8 मैं→हम; ज़→ज (F4); no ergative needed (intransitive)
+2,PATTERN_हम,F8,मैं यह किताब पढ़ चुका हूँ,हम ई किताब पढ़ चुका हैं,hum ee kitaab padh chuka hain,F8 मैं→हम + F20 यह→ई; perfective no ने (F14)
+3,PATTERN_हम,F8,मेरा घर शहर में है,हमार घर सहर में है,hamaar ghar sahar mein hai,F8 मेरा→हमार + F1 श→स
+4,PATTERN_हम,F8,मुझे यह गाना बहुत पसंद है,हमको ई गाना बेसी पसंद है,humko ee gaana besi pasand hai,F8 मुझे→हमको + F20 + ज़्यादा→बेसी
+5,PATTERN_हम,F8,मैं सुबह जल्दी उठता हूँ,हम भोर जल्दी उठता हैं,hum bhor jaldi uthata hain,F8 मैं→हम + सुबह→भोर; present habit
+6,PATTERN_हम,F8,मैंने खाना खा लिया,हम खाना खा लिया,hum khaana khaa liya,F8 मैं→हम; F14 ergative ने dropped
+7,PATTERN_हम,F8,मैं कल ज़रूर आऊँगा,हम कल जरूर आऊँगा,hum kal zaroor aaunga,F8 मैं→हम + ज़→ज; future -ऊँगा (standard; not -इब)
+8,PATTERN_हम,F8,मेरा भाई बहुत अच्छा है,हमार भाई बढ़िया है,hamaar bhai badhiya hai,F8 मेरा→हमार + अच्छा→बढ़िया; बहुत dropped
+9,PATTERN_हम,F8,मुझे दो कप चाय दो,हमको दुइ कप चाय दे दो,humko dui cup chaay de do,F8 मुझे→हमको + दो→दुइ
+10,PATTERN_हम,F8,मैं शाम को पहुँचूँगा,हम सांझ के पहुँचूँगा,hum saanjh ke pahunchunga,F8 मैं→हम + शाम→सांझ + श→स
+11,PATTERN_तो,F9,आप कहाँ जा रहे हैं,तो कहई जा रहे हो,to kahai ja rahe ho,F9 आप→तो + कहाँ→कहई; plural हो with तो
+12,PATTERN_तो,F9,आपका नाम क्या है,तोहार नाम का है,tohaar naam ka hai,F9 आपका→तोहार + क्या→का
+13,PATTERN_तो,F9,आप यह काम कर सकते हैं,तो ई काम कर सकते हो,to ee kaam kar sakte ho,F9 आप→तो + F20 यह→ई
+14,PATTERN_तो,F9,आप कैसे हैं,तो कइसन हो,to kaisan ho,F9 आप→तो + कैसा→कइसन
+15,PATTERN_तो,F9,आपको यह घर पसंद आया,तोहार को ई घर पसंद आया,tohaar ko ee ghar pasand aaya,F9 आपको→तोहार को + F20; no gender on घर
+16,PATTERN_तो,F9,आप कल सुबह आइए,तो कल भोर आइए,to kal bhor aaiye,F9 आप→तो + सुबह→भोर; imperative
+17,PATTERN_तो,F9,आपने खाना खाया,तोने खाना खाया,tone khaana khaaya,F9 आपने→तोने; ergative with तो (standard)
+18,PATTERN_तो,F9,आप बहुत अच्छा काम करते हैं,तो बढ़िया काम करते हो,to badhiya kaam karte ho,F9 आप→तो + अच्छा→बढ़िया
+19,PATTERN_तो,F9,आप कितने दिन रुकेंगे,तो कय दिन रुकेंगे,to kay din rukenge,F9 आप→तो + कितने→कय
+20,PATTERN_तो,F9,आप नहीं आए थे,तो नइखे आए थे,to naike aaye the,F9 आप→तो + नहीं→नइखे
+21,PATTERN_ई_ऊ,F20,यह किताब नई है,ई किताब नई है,ee kitaab nai hai,F20 यह→ई; feminine noun keeps gender (animate/lexical)
+22,PATTERN_ई_ऊ,F20,वह लड़का मेरा दोस्त है,ऊ लड़का हमार दोस्त है,oo ladka hamaar dost hai,F20 वह→ऊ + F8 मेरा→हमार
+23,PATTERN_ई_ऊ,F20,यह क्या है,ई का है,ee ka hai,F20 यह→ई + क्या→का
+24,PATTERN_ई_ऊ,F20,वह घर बहुत बड़ा है,ऊ घर बढ़िया बड़ा है,oo ghar badhiya bada hai,F20 वह→ऊ + अच्छा→बढ़िया; no gender on घर
+25,PATTERN_ई_ऊ,F20,यह कहाँ से आया,ई कहई से आया,ee kahai se aaya,F20 यह→ई + कहाँ→कहई
+26,PATTERN_ई_ऊ,F20,वह लोग यहाँ रहते हैं,ऊ लोग इहाँ रहते हैं,oo log ihaan rahte hain,F20 वह→ऊ + यहाँ→इहाँ
+27,PATTERN_ई_ऊ,F20,यह काम नहीं होगा,ई काम नइखे होगा,ee kaam naike hoga,F20 यह→ई + नहीं→नइखे
+28,PATTERN_ई_ऊ,F20,वह दो किलो चावल दो,ऊ दुइ किलो चावल दे,oo dui kilo chaawal de,F20 वह→ऊ + दो→दुइ
+29,PATTERN_ई_ऊ,F20,यह क्यों हुआ,ई काहे हुआ,ee kaahe hua,F20 यह→ई + क्यों→काहे
+30,PATTERN_ई_ऊ,F20,वह सुबह जाएगा,ऊ भोर जाएगा,oo bhor jaayega,F20 वह→ऊ + सुबह→भोर
+31,PATTERN_no_gender,F11,यह घर नई है,ई घर नया है,ee ghar naya hai,F11 no gender: घर (m) + नया (m); standard नई wrong here
+32,PATTERN_no_gender,F11,मेरी किताब यहाँ रखी है,हमार किताब इहाँ रखा है,hamaar kitaab ihaan rakha hai,F11 no gender: किताब (f) takes m participle रखा
+33,PATTERN_no_gender,F11,यह लड़की क्यों रोया,ई लड़की काहे रोया,ee ladki kaahe roya,F11 no gender: लड़की takes m verb रोया
+34,PATTERN_no_gender,F11,वह चाय गरम है,ऊ चाय गरम है,oo chaay garam hai,F11 no gender: चाय (f) + m adj गरम
+35,PATTERN_no_gender,F11,मेरी साड़ी नई है,हमार साड़ी नया है,hamaar saari naya hai,F11 no gender: साड़ी (f) + m adj नया
+36,PATTERN_no_gender,F11,यह बात ठीक नहीं है,ई बात ठीक नइखे है,ee baat theek naike hai,F11 no gender: बात (f) + m agreement ठीक/है
+37,PATTERN_no_gender,F11,वह मेज़ ऊँची है,ऊ मेज ऊँचा है,oo mej ooncha hai,F11 no gender: मेज़ (f) + m adj ऊँचा
+38,PATTERN_no_gender,F11,यह रोटी ताज़ी है,ई रोटी ताजा है,ee roti taaza hai,F11 no gender: रोटी (f) + m adj ताजा
+39,PATTERN_no_gender,F11,मेरी बहन यहाँ गई,हमार बहन इहाँ गया,hamaar bahen ihaan gaya,F11 no gender: बहन (f) takes m verb गया
+40,PATTERN_no_gender,F11,यह किताब पुरानी है,ई किताब पुराना है,ee kitaab puraana hai,F11 no gender: किताब (f) + m adj पुराना
+41,PATTERN_no_plural,F12,ये किताबें अच्छी हैं,ई किताब बढ़िया है,ee kitaab badhiya hai,F12 no plural: किताब unmarked + singular verb है
+42,PATTERN_no_plural,F12,वे लड़के खेल रहे हैं,ऊ लड़का खेल रहा है,oo ladka khel raha hai,F12 no plural: लड़का unmarked + singular verb
+43,PATTERN_no_plural,F12,ये फूल सुंदर हैं,ई फूल सुंदर है,ee phool sundar hai,F12 no plural: फूल unmarked + singular adj/verb
+44,PATTERN_no_plural,F12,मुझे दो किताबें दो,हमको दुइ किताब दे दो,humko dui kitaab de do,F12 no plural: number दुइ + singular किताब
+45,PATTERN_no_plural,F12,वे लोग कहाँ गए,ऊ लोग कहई गया,oo log kahai gaya,F12 no plural: लोग unmarked + singular verb गया
+46,PATTERN_no_plural,F12,ये कुर्सियाँ टूट गईं,ई कुर्सी टूट गया,ee kursi toot gaya,F12 no plural: कुर्सी unmarked + m/singular गया
+47,PATTERN_no_plural,F12,ये आम कितने मीठे हैं,ई आम कय मीठा है,ee aam kay meetha hai,F12 no plural + कितने→कय + no gender
+48,PATTERN_no_plural,F12,वे मकान बड़े हैं,ऊ मकान बड़ा है,oo makaan bada hai,F12 no plural: मकान unmarked + singular adj
+49,PATTERN_no_plural,F12,ये चाय के कप कहाँ हैं,ई चाय के कप कहई है,ee chaay ke cup kahai hai,F12 no plural: कप unmarked + singular verb
+50,PATTERN_no_plural,F12,मेरे दोस्त आए हैं,हमार दोस्त आया है,hamaar dost aaya hai,F12 no plural: दोस्त unmarked + singular verb आया
+51,PATTERN_no_ergative,F14,मैंने खाना खाया,हम खाना खाया,hum khaana khaaya,F14 no ergative: हम without ने
+52,PATTERN_no_ergative,F14,उसने किताब पढ़ी,ऊ किताब पढ़ा,oo kitaab padha,F14 no ergative: ऊ without ने + no gender पढ़ा
+53,PATTERN_no_ergative,F14,राम ने पत्र लिखा,राम पत्र लिखा,raam patra likha,F14 no ergative: राम without ने
+54,PATTERN_no_ergative,F14,मैंने यह काम किया,हम ई काम किया,hum ee kaam kiya,F14 no ergative + F20 यह→ई
+55,PATTERN_no_ergative,F14,उसने दो कप चाय पी,ऊ दुइ कप चाय पिया,oo dui cup chaay piya,F14 no ergative + दो→दुइ + m पिया
+56,PATTERN_no_ergative,F14,उसने मुझे बुलाया,ऊ हमको बुलाया,oo humko bulaaya,F14 no ergative + F8 मुझे→हमको
+57,PATTERN_no_ergative,F14,मैंने सुबह नाश्ता किया,हम भोर नास्ता किया,hum bhor naasta kiya,F14 no ergative + सुबह→भोर
+58,PATTERN_no_ergative,F14,उसने गाना गाया,ऊ गाना गाया,oo gaana gaaya,F14 no ergative: no ने
+59,PATTERN_no_ergative,F14,मैंने कल घर बनाया,हम कल घर बनाया,hum kal ghar banaaya,F14 no ergative: हम without ने
+60,PATTERN_no_ergative,F14,उसने यह बात कही,ऊ ई बात कहा,oo ee baat kaha,F14 no ergative + F20 + no gender कहा
+61,PATTERN_vocab_का,F10,यह क्या है,ई का है,ee ka hai,F10 क्या→का (what)
+62,PATTERN_vocab_का,F10,तुम क्या कर रहे हो,तू का कर रहे हो,tuu ka kar rahe ho,F10 क्या→का
+63,PATTERN_vocab_का,F10,क्या हुआ,का हुआ,ka hua,F10 क्या→का
+64,PATTERN_vocab_का,F10,आप क्या खाएँगे,तो का खाएँगे,to ka khaenge,F10 क्या→का
+65,PATTERN_vocab_का,F10,यह क्या कहते हैं,ई का कहते हैं,ee ka kahte hain,F10 क्या→का
+66,PATTERN_vocab_का,F10,मुझे क्या पता,हमको का पता,humko ka pata,F10 क्या→का + F8
+67,PATTERN_vocab_का,F10,बाहर क्या हो रहा है,बाहर का हो रहा है,baahar ka ho raha hai,F10 क्या→का
+68,PATTERN_vocab_का,F10,आपने क्या देखा,तोने का देखा,tone ka dekha,F10 क्या→का; ergative retained (standard)
+69,PATTERN_vocab_का,F10,क्या बात है,का बात है,ka baat hai,F10 क्या→का
+70,PATTERN_vocab_का,F10,इसमें क्या लिखा है,इसमें का लिखा है,ismein ka likha hai,F10 क्या→का
+71,PATTERN_vocab_काहे,F10,तुम क्यों रो रहे हो,तू काहे रो रहे हो,tuu kaahe ro rahe ho,F10 क्यों→काहे (why)
+72,PATTERN_vocab_काहे,F10,यह क्यों हुआ,ई काहे हुआ,ee kaahe hua,F10 क्यों→काहे
+73,PATTERN_vocab_काहे,F10,वह क्यों नहीं आया,ऊ काहे नइखे आया,oo kaahe naike aaya,F10 क्यों→काहे + नहीं→नइखे
+74,PATTERN_vocab_काहे,F10,क्यों जा रहे हो,काहे जा रहे हो,kaahe ja rahe ho,F10 क्यों→काहे
+75,PATTERN_vocab_काहे,F10,आप क्यों हँस रहे हैं,तो काहे हँस रहे हो,to kaahe hans rahe ho,F10 क्यों→काहे + F9
+76,PATTERN_vocab_काहे,F10,मैं क्यों जाऊँ,हम काहे जाऊँ,hum kaahe jaun,F10 क्यों→काहे + F8
+77,PATTERN_vocab_काहे,F10,वह क्यों देर से आया,ऊ काहे देर से आया,oo kaahe der se aaya,F10 क्यों→काहे
+78,PATTERN_vocab_काहे,F10,यह क्यों टूटा,ई काहे टूटा,ee kaahe toota,F10 क्यों→काहे
+79,PATTERN_vocab_काहे,F10,तुम क्यों चिंता करते हो,तू काहे चिंता करते हो,tuu kaahe chinta karte ho,F10 क्यों→काहे
+80,PATTERN_vocab_नइखे,F10,मैं नहीं जाऊँगा,हम नइखे जाऊँगा,hum naike jaunga,F10 नहीं→नइखे (not)
+81,PATTERN_vocab_नइखे,F10,यह नहीं होगा,ई नइखे होगा,ee naike hoga,F10 नहीं→नइखे
+82,PATTERN_vocab_नइखे,F10,वह नहीं आया,ऊ नइखे आया,oo naike aaya,F10 नहीं→नइखे
+83,PATTERN_vocab_नइखे,F10,मुझे नहीं पता,हमको नइखे पता,humko naike pata,F10 नहीं→नइखे + F8
+84,PATTERN_vocab_नइखे,F10,यह नहीं चलेगा,ई नइखे चलेगा,ee naike chalega,F10 नहीं→नइखे
+85,PATTERN_vocab_नइखे,F10,तुम नहीं समझे,तू नइखे समझे,tuu naike samjhe,F10 नहीं→नइखे
+86,PATTERN_vocab_नइखे,F10,यह अच्छा नहीं है,ई बढ़िया नइखे है,ee badhiya naike hai,F10 नहीं→नइखे + अच्छा→बढ़िया
+87,PATTERN_vocab_नइखे,F10,मैं नहीं भूला,हम नइखे भूला,hum naike bhoola,F10 नहीं→नइखे
+88,PATTERN_vocab_नइखे,F10,वह नहीं जानता,ऊ नइखे जानता,oo naike jaanta,F10 नहीं→नइखे
+89,PATTERN_vocab_नइखे,F10,यह काम नहीं होगा,ई काम नइखे होगा,ee kaam naike hoga,F10 नहीं→नइखे
+90,PATTERN_vocab_नइखे,F10,आप नहीं आए,तो नइखे आए,to naike aaye,F10 नहीं→नइखे + F9
+91,PATTERN_श_स,F1,मेरा शहर बहुत अच्छा है,हमार सहर बढ़िया है,hamaar sahar badhiya hai,F1 श→स (शहर→सहर)
+92,PATTERN_श_स,F1,वह शाम को आएगा,ऊ सांझ के आएगा,oo saanjh ke aayega,F1 श→स (शाम→सांझ)
+93,PATTERN_श_स,F1,मुझे शराब नहीं पीनी,हमको सराब नइखे पीनी,humko saraab naike peeni,F1 श→स (शराब→सराब)
+94,PATTERN_श_स,F1,यह शब्द क्या है,ई सब्द का है,ee sabd ka hai,F1 श→स (शब्द→सब्द)
+95,PATTERN_श_स,F1,शरीर दर्द है,सरीर दर्द है,sareer dard hai,F1 श→स (शरीर→सरीर)
+96,PATTERN_श_स,F1,वह शहीद है,ऊ सहीद है,oo saheed hai,F1 श→स (शहीद→सहीद)
+97,PATTERN_श_स,F1,मैंने शादी में गया,हम सादी में गया,hum saadi mein gaya,F1 श→स (शादी→सादी) + no ergative
+98,PATTERN_श_स,F1,यह शहद मीठा है,ई सहद मीठा है,ee sahad meetha hai,F1 श→स (शहद→सहद)
+99,PATTERN_श_स,F1,श्री कृष्ण ने कहा,स्री कृष्ण कहा, sree krishn kaha,F1 श→स (श्री→स्री) + no ergative

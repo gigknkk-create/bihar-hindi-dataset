@@ -1,0 +1,70 @@
+id,category,standard_hindi,standard_roman,bihari_hindi,bihari_roman,feature_code,source_type,notes
+1,सब्ज़ी,कद्दू (लाल कद्दू),kaddu (laal kaddu),कोहड़ा,kohda,-,attested,red pumpkin; distinct from F1 कद्दू=लौकी
+2,व्यंजन,पका चावल,paka chawal,भात,bhaat,F6,attested,lengthened इ→ई
+3,व्याकरण,नहीं,nahin,नइखे,naikhe,F5,attested,no/not
+4,सर्वनाम,यह,yah,ई,ee,-,attested,this
+5,सर्वनाम,वह,vah,ऊ,oo,-,attested,that
+6,प्रकृति,शहर,shhr,सहर,shr,F1,rule,city/town; श→स
+7,व्यवसाय,शास्त्र,shaastr,सास्त्र,saastr,F1,rule,scripture/discipline
+8,मनोभाव,शर्म,shrm,सर्म,srm,F1,rule,shame/modesty
+9,सामाजिक,शर्त,shrt,सर्त,srt,F1,rule,condition
+10,सामाजिक,शिकायत,shikaayt,सिकायत,sikaayt,F1,rule,complaint
+11,सामाजिक,शोर,shor,सोर,sor,F1,rule,noise
+12,भावना,आशीर्वाद,aasheervaad,आसीरबाद,aaseerbaad,F1,rule,blessing; श→स
+13,प्रकृति,दशा,dshaa,दसा,dsaa,F1,rule,condition/state
+14,भावना,दोष,dosh,दोस,dos,F2,rule,fault/blame; ष→स
+15,सामाजिक,विषय,vishy,विसय,visy,F2,rule,subject/matter
+16,सामाजिक,दृष्टि,drishti,दिस्टि,disti,F2,rule,sight/view
+17,शरीर-क्रिया,क्षत,ksht,खत,kht,F3,rule,wound; क्ष→ख
+18,भावना,क्षमा,kshmaa,खमा,khmaa,F3,rule,forgiveness; क्ष→ख
+19,शरीर-क्रिया,रक्षा,rkshaa,रखा,rkhaa,F3,rule,protection; क्ष→ख
+20,संख्या,लक्ष,lksh,लख,lkh,F3,rule,hundred thousand; क्ष→ख
+21,समय,अक्षर,akshr,अखर,akhr,F3,rule,letter/character; क्ष→ख
+22,प्रकृति,ज़रूरत,jroort,जरूरत,jroort,F4,rule,need; ज़→ज
+23,समय,ज़माना,jmaanaa,जमाना,jmaanaa,F4,rule,era; ज़→ज
+24,सामाजिक,ज़मींदार,jmeendaar,जमींदार,jmeendaar,F4,rule,landlord; ज़→ज
+25,काम,ज़िद,jid,जिद,jid,F4,rule,stubbornness; ज़→ज
+26,सामाजिक,ज़ंजीर,jnjeer,जंजीर,jnjeer,F4,rule,chain; ज़→ज
+27,व्यवसाय,ज़रिया,jriyaa,जरिया,jriyaa,F4,rule,means/source; ज़→ज
+28,प्रकृति,ऐंठन,ainthn,अइंठन,ainthn,F5,rule,sprain/twist; ऐ→अइ
+29,समय,बैसाख,baisaakh,बइसाख,bisaakh,F5,rule,month of Baisakh; ऐ→अइ
+30,सामाजिक,कैद,kaid,कइद,kid,F5,rule,imprisonment; ऐ→अइ
+31,समय,औज़ार,aujaar,अउज़ार,aujaar,F5,rule,tool; औ→अउ
+32,सामाजिक,औरत,aurt,अउरत,aurt,F5,rule,woman; औ→अउ
+33,काम,चौकी,chaukee,चउकी,chukee,F5,rule,post/seat; औ→अउ
+34,समय,पौना,paunaa,पउना,punaa,F5,rule,quarter/one-and-a-half; औ→अउ
+35,प्रकृति,धौंस,dhauns,धउंस,dhuns,F5,rule,bluster/force; औ→अउ
+36,सामाजिक,गौना,gaunaa,गउना,gunaa,F5,rule,small/local; औ→अउ
+37,खाद्य,पानी,paanee,पानी,paanee,-,control,identical in Bihari Hindi (water)
+38,घर,तश्तरी,tshtree,तश्तरी,tshtree,-,control,identical in Bihari Hindi (plate)
+39,घर,तंबाकू,tnbaakoo,तंबाकू,tnbaakoo,-,control,identical in Bihari Hindi (tobacco)
+40,शरीर,हाड़,haad,हाड़,haad,-,control,identical in Bihari Hindi (bone)
+41,शरीर,पसली,pslee,पसली,pslee,-,control,identical in Bihari Hindi (rib)
+42,शरीर,कोहनी,kohnee,कोहनी,kohnee,-,control,identical in Bihari Hindi (elbow)
+43,शरीर,अंगूठा,angoothaa,अंगूठा,angoothaa,-,control,identical in Bihari Hindi (thumb)
+44,रिश्ते,भाई,bhaaee,भाई,bhaaee,-,control,identical in Bihari Hindi (brother)
+45,रिश्ते,चाचा,chaachaa,चाचा,chaachaa,-,control,identical in Bihari Hindi (uncle)
+46,रिश्ते,मामा,maamaa,मामा,maamaa,-,control,identical in Bihari Hindi (maternal uncle)
+47,रिश्ते,नानी,naanee,नानी,naanee,-,control,identical in Bihari Hindi (grandmother)
+48,रिश्ते,दादी,daadee,दादी,daadee,-,control,identical in Bihari Hindi (grandmother (pat.))
+49,पशु-पक्षी,साँप,saanp,साँप,saanp,-,control,identical in Bihari Hindi (snake)
+50,प्रकृति,आग,aag,आग,aag,-,control,identical in Bihari Hindi (fire)
+51,प्रकृति,धूप,dhoop,धूप,dhoop,-,control,identical in Bihari Hindi (sunlight)
+52,प्रकृति,धारा,dhaaraa,धारा,dhaaraa,-,control,identical in Bihari Hindi (stream)
+53,खेल,कबड्डी,kbddee,कबड्डी,kbddee,-,control,identical in Bihari Hindi (kabaddi)
+54,खेल,गिल्ली-डंडा,gilleedndaa,गिल्ली-डंडा,gilleedndaa,-,control,identical in Bihari Hindi (gilli-danda)
+55,खेल,पतंग,ptng,पतंग,ptng,-,control,identical in Bihari Hindi (kite)
+56,संगीत,ढोल,dhol,ढोल,dhol,-,control,identical in Bihari Hindi (drum)
+57,संगीत,बंसी,bnsee,बंसी,bnsee,-,control,identical in Bihari Hindi (flute)
+58,त्योहार,छठ,chhth,छठ,chhth,-,control,identical in Bihari Hindi (Chhath festival)
+59,त्योहार,होली,holee,होली,holee,-,control,identical in Bihari Hindi (Holi)
+60,औज़ार,हँसिया,hnsiyaa,हँसिया,hnsiyaa,-,control,identical in Bihari Hindi (sickle)
+61,औज़ार,कुदाल,kudaal,कुदाल,kudaal,-,control,identical in Bihari Hindi (spade)
+62,औज़ार,हथौड़ा,hthaudaa,हथौड़ा,hthaudaa,-,control,identical in Bihari Hindi (hammer)
+63,व्यवसाय,लुहार,luhaar,लुहार,luhaar,-,control,identical in Bihari Hindi (blacksmith)
+64,व्यवसाय,कुम्हार,kumhaar,कुम्हार,kumhaar,-,control,identical in Bihari Hindi (potter)
+65,व्यवसाय,नाई,naaee,नाई,naaee,-,control,identical in Bihari Hindi (barber)
+66,व्यवसाय,धोबी,dhobee,धोबी,dhobee,-,control,identical in Bihari Hindi (washerman)
+67,सामाजिक,दहेज,dhej,दहेज,dhej,-,control,identical in Bihari Hindi (dowry)
+68,मनोभाव,खुश,khush,खुश,khush,-,control,identical in Bihari Hindi (happy)
+69,मनोभाव,गरीब,greeb,गरीब,greeb,-,control,identical in Bihari Hindi (poor)

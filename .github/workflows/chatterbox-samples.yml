@@ -1,0 +1,41 @@
+name: Generate Chatterbox Hindi Samples
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chatterbox-samples-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install system deps and CPU PyTorch + Chatterbox
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg libsndfile1
+          python -m pip install --upgrade pip
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts edge-tts soundfile
+
+      - name: Generate Hindi samples with Chatterbox
+        run: python scripts/gen_chatterbox_samples.py
+
+      - name: Upload generated MP3 samples
+        uses: actions/upload-artifact@v7
+        with:
+          name: chatterbox-hindi-samples
+          path: audio/chatterbox/*.mp3
+          if-no-files-found: error

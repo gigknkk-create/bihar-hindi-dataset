@@ -1,0 +1,9 @@
+ttsenv/
+__pycache__/
+*.pyc
+.wrangler/
+audio/samples/
+audio/elevenlabs/*.mp3
+audio/chatterbox/
+.env
+*.bak

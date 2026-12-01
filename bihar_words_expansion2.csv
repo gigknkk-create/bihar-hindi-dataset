@@ -1,0 +1,81 @@
+id,category,standard_hindi,standard_roman,bihari_hindi,bihari_roman,feature_code,source_type,notes
+1,मौसम,गर्म हवा,garam hawa,गरम हवा,garam hawa,F4,rule,no schwa fronting: garam NOT garm
+2,मौसम,ठंडी हवा,thandi hawa,ठंढा हवा,thandha hawa,F4,rule,retroflex ड; final ई→आ
+3,मौसम,ठिठुरना,thithurna,ठिठुराना,thithuraanaa,F4,rule,infinitive -naa retained
+4,मौसम,षड्यंत्र,shadyantra,सडयंत्र,sadyantra,F1,rule,ष→स (rare word)
+5,मौसम,ऐनक,ainak,अइनक,ainak,F5,rule,ऐ→अइ
+6,मौसम,बैसाखी,baisakhi,बइसाखी,baisakhi,F5,rule,ऐ→अइ diphthong breaking
+7,मौसम,अंधड़,andhad,अंधडा,andhadaa,F6,rule,final vowel lengthening
+8,मौसम,पसीना,paseena,पसीना,paseena,-,control,identical (sweat)
+9,मौसम,लू,loo,लू,loo,-,control,identical (hot wind)
+10,मौसम,मेघ,megh,मेघ,megh,-,control,"identical (cloud, lit.)"
+11,मौसम,बूंदा बांदी,boonda baandi,बूंदा बांदी,boonda baandi,-,control,identical (drizzle)
+12,मौसम,बिजली चमकना,bijli chamakna,बिजली चमकना,bijli chamakna,-,control,identical (lightning)
+13,मौसम,गड़गड़ाहट,gadgadaahat,गड़गड़ाहट,gadgadaahat,-,control,identical (thunder)
+14,मौसम,उमस,umas,उमस,umas,-,control,identical (humid heat)
+15,शरीर,कलाई,kalai,कुलाई,kulai,F4,rule,schwa retention kul-
+16,शरीर,भौंह,bhaunh,भौंही,bhaunhi,F6,rule,lengthened final -ई
+17,शरीर,केश,kesh,केस,kes,F1,rule,श→स: kesh→kes (hair)
+18,शरीर,वर्षा,varsha,वरसा,varsa,F3,rule,cluster epenthesis var+sa
+19,शरीर,पक्षी,pakshi,पक्खी,pakkhi,F3,rule,cluster gemination पक्खी
+20,शरीर,नाभि,naabhi,नाभी,naabhi,F6,rule,lengthened final vowel
+21,शरीर,खोपड़ी,khopdi,खोपड़ा,khopdaa,F11,rule,fem→masc default: khopdaa
+22,शरीर,ऊँगली,oongli,ऊँगली,oongli,-,control,identical (finger)
+23,शरीर,ठोड़ी,thodi,ठोड़ी,thodi,-,control,identical (chin)
+24,शरीर,गाल,gaal,गाल,gaal,-,control,identical (cheek)
+25,शरीर,पलक,palak,पलक,palak,-,control,identical (eyelid)
+26,शरीर,तनी,tani,तनी,tani,-,control,identical (tendon)
+27,शरीर,रग,rag,रग,rag,-,control,identical (vein)
+28,शरीर,पिंडली,pindli,पिंडली,pindli,-,control,identical (calf)
+29,शरीर,टखना,takhna,टखना,takhna,-,control,identical (ankle)
+30,भोजन,खोबा,khobaa,खोबा,khobaa,F18,control,puffed-rice cake (Mithila)
+31,भोजन,ठेकुआ,thekua,ठेकुआ,thekuaa,F6,control,final vowel lengthening
+32,भोजन,चोखा,chokha,चोखा,chokha,F18,control,mashed dish; Bihar-specific
+33,भोजन,खाजा,khaaja,खाजा,khaaja,F18,control,flaky sweet (Silao); Bihar-specific
+34,भोजन,बलुशाही,balushahi,बलुशाही,balushahi,F18,control,flaky sweet; Bihar-specific
+35,भोजन,परमानंद,parmaanand,परमानंद,parmaanand,F18,control,Bihar milk sweet; Bihar-specific
+36,भोजन,तिलकुट,tilkut,तिलकुट,tilkut,F18,control,sesame brittle; Bihar-specific
+37,भोजन,खुरमा,khurma,खुरमा,khurma,F18,control,Dev Deepawali sweet; Bihar-specific
+38,भोजन,बाज़का,baazka,बाज़का,baazka,F18,control,bitter-gourd crisps; Bihar-specific
+39,भोजन,आड़ा,aada,आड़ा,aada,F18,control,terracotta milk cake; Bihar-specific
+40,भोजन,सत्तू-पानी,sattu-pani,सत्तू-पानी,sattu-pani,F18,control,coolant drink; Bihar-specific
+41,भोजन,धुस्का,dhuska,धुस्का,dhuska,F18,control,rice-flour snack; Bihar-specific
+42,भोजन,लाई,laai,लाई,laai,F18,control,puffed-rice ball; Bihar-specific
+43,भोजन,पान,paan,पान,paan,F18,control,betel leaf; Bihar-specific
+44,भोजन,अनार,anaar,अनार,anaar,-,control,pomegranate; Bihar-specific
+45,भोजन,पूड़ी,poori,पूड़ी,poori,-,control,fried bread; Bihar-specific
+46,भोजन,दाल-रोटी,daal-roti,दाल-रोटी,daal-roti,-,control,staple meal; Bihar-specific
+47,भोजन,पेड़ा,pedaa,पेड़ा,pedaa,-,control,milk sweet; Bihar-specific
+48,भोजन,भात,bhaat,भात,bhaat,-,control,cooked rice; Bihar-specific
+49,रिश्ते,सौतेला,saautela,सौतला,sautla,F4,rule,schwa: saut- not saute-
+50,रिश्ते,कनिष्ठ,kanishth,कनिठ,kanith,F1,rule,ष simplification
+51,रिश्ते,परिवार,pariwaar,परिवारा,pariwaara,F19,attested,"family, Bihar colloquial -a"
+52,रिश्ते,मायके,maayke,माहिनी,maahini,F19,attested,wife's parental home
+53,व्यवसाय,मजदूर,majdoor,मजदूरा,majdoora,F19,attested,labourer; Bihar colloquial -a
+54,व्यवसाय,बढ़ई,badhai,बढ़हई,badhai,F3,rule,cluster epenthesis: bad+ha+i
+55,व्यवसाय,दस्तकार,dastaakaar,दस्तकार,dastaakaar,F3,control,स्त cluster: dasta-kaar
+56,व्यवसाय,व्यापारी,vyaapaari,ब्यापारी,byaapaari,F3,rule,व्→ब् cluster simplification
+57,व्यवसाय,कमारा,kamaara,कमरवा,kamarva,F19,attested,servant/farmhand (Bihar colloquial)
+58,व्यवसाय,माशी,maashi,माइकी,maaiki,F19,attested,"midwife/dai, Bihar form"
+59,व्यवसाय,चमार,chamaar,चमार,chamaar,-,control,identical (leatherworker)
+60,व्यवसाय,डोम,dom,डोम,dom,-,control,identical (basket-weaver)
+61,व्यवसाय,बनिया,baniya,बनिया,baniya,-,control,identical (grocer)
+62,व्यवसाय,मछुआरा,machhuaara,मछुआरा,machhuaara,-,control,identical (fisherman)
+63,व्यवसाय,जजमान,jajmaan,जजमान,jajmaan,-,control,identical (patron)
+64,गाँव,पोखर,pokhar,पोखर,pokhar,F19,control,Bihar word for pond (cf. तालाब)
+65,गाँव,कटिया,katiya,कटिया,katiya,F19,control,bamboo grain-storage bin
+66,गाँव,बखरी,bakhari,बखरी,bakhari,F19,control,mud-and-straw grain bin
+67,गाँव,उसारा,usaara,उसारा,usaara,F19,control,raised grain/straw platform
+68,गाँव,डीह,deeh,डीह,डीह,F19,control,village/homestead mound (Magahi)
+69,गाँव,नहर,nahar,नहर,नहर,-,control,identical (canal)
+70,गाँव,बाड़ी,baadi,बाड़ी,baadi,-,control,identical (backyard)
+71,गाँव,बांस,baans,बांस,baans,-,control,identical (bamboo)
+72,गाँव,नीम,neem,नीम,neem,-,control,identical (neem tree)
+73,गाँव,पीपल,peepal,पीपल,peepal,-,control,identical (sacred fig)
+74,गाँव,बरगद,bargad,बरगद,bargad,-,control,identical (banyan)
+75,गृहस्थी,मैचिस,maachis,माचिस,maachis,F4,rule,schwa: maach- not maachi-
+76,गृहस्थी,पत्ती,patti,पत्ता,pattaa,F11,rule,fem→masc default: pattaa
+77,गृहस्थी,डली,dali,डली,डली,F19,control,flat winnowing/basket tray
+78,गृहस्थी,चंगनी,changni,चंगनी,चंगनी,F19,control,tongs/poker
+79,गृहस्थी,गिराह,giraah,गिराह,गिराह,F19,control,water vessel
+80,गृहस्थी,काँटा,kaanta,काँटा,kaanta,-,control,identical (fork)

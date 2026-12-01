@@ -1,0 +1,97 @@
+﻿id,scenario,exchange_number,speaker,standard,bihari,romanized,features
+01,सब्जी मंडी में भाव तय करना,1,A,"भैया, यह टमाटर कितने का है?","भैया, ई टमाटर कय का है?","bhaiyaa, ee tamatar kay kaa hai?","F10,F20"
+01,सब्जी मंडी में भाव तय करना,2,B,"सेठ, तीस रुपया किलो लगेगा। आज का ताजा माल है।","सेठ, तीस रुपया किलो लगेगा। आज का ताजा माल है।","seth, tees rupayaa kilo lagega. aaj kaa taajaa maal hai.",control
+01,सब्जी मंडी में भाव तय करना,3,A,"भैया, इतना महँगा काहे? बीस में दे दो, हम दो किलो लेंगे।","भैया, इतना महँगा काहे? बीस में दे दो, हम दुइ किलो लेब।","bhaiyaa, itnaa mehngaa kaahe? bees mein de do, ham dui kilo leb.","F10,F8"
+01,सब्जी मंडी में भाव तय करना,4,B,"बीस में तो साहब, बेचना पड़ेगा। अढ़ाई पच्चीस में दे दूँगा।","बीस में तो साहब, बेचना पड़ेगा। अढ़ाई पच्चीस में देब।","bees mein to saahab, bechnaa padegaa. adhaaii pachchees mein deb.","F10,F12"
+01,सब्जी मंडी में भाव तय करना,5,A,"पच्चीस तो बहुत हो गया। चौबीस में तोल लो, बाकी दूसरे से लेना।","पच्चीस तो बहुत हो गया। चौबीस में तोल लो, बाकी दूसरा से लेब।","pachchees to bahut ho gayaa. chaubees mein tol lo, baaki doosraa se leb.","F10,F8,F12"
+01,सब्जी मंडी में भाव तय करना,6,B,"चलो, आपकी बात मानता हूँ। चौबीस दीजिए, अच्छा माल है।","चलो, तोहार बात मानता हूँ। चौबीस दीं, बढ़िया माल है।","chalo, tohaar baat maantaa hoon. chaubees deen, badhiyaa maal hai.","F9,F10"
+01,सब्जी मंडी में भाव तय करना,7,A,इसी सब्जी के साथ एक किलो प्याज भी दे दो।,इसी सब्जी के साथ एक किलो प्याज भी दे दो।,isee sabzi ke saath ek kilo pyaaj bhee de do.,F4
+01,सब्जी मंडी में भाव तय करना,8,B,"लो, सब दे दिया। रुपया गिन लो, फिर फटाफट निकलिए।","लो, सब दे दिया। रुपया गिन लो, फिर फटाफट निकलीं।","lo, sab de diyaa. rupayaa gin lo, phir fataafat nikaleen.",control
+02,बैंक में पैसे जमा करना,1,A,"भैया, मुझे अपने खाते में पैसा जमा करना है।","भैया, हमें अपना खाता में पैसा जमा करना है।","bhaiyaa, hamein apnaa khaataa mein paisaa jamaa karnaa hai.",F8
+02,बैंक में पैसे जमा करना,2,B,कितना रुपया जमा करना है और किस खाते में?,कय रुपया जमा करना है आ किस खाता में?,kay rupayaa jamaa karnaa hai aa kis khaataa mein?,F10
+02,बैंक में पैसे जमा करना,3,A,"पंद्रह हजार रुपया, बचत खाते में। फॉर्म कहाँ मिलेगा?","पंद्रह हजार रुपया, बचत खाता में। फॉर्म कहई मिलेगा?","pandrah hajaar rupayaa, bachat khaataa mein. form kahee milegaa?",F10
+02,बैंक में पैसे जमा करना,4,B,वहाँ खिड़की पर मिलेगा। खाता संख्या और नाम भरकर यहाँ ले आइए।,ऊँ खिड़की पर मिलेगा। खाता संख्या आ नाम भरकर ईयाँ ले आइए।,oon khidki par milegaa. khaataa sankhya aa naam bharakar iiyaan le aaiye.,F20
+02,बैंक में पैसे जमा करना,5,A,"लीजिए, फॉर्म भर दिया और रुपया भी।","लीजिए, फॉर्म भर दिया आ रुपया भी।","leejiye, form bhar diyaa aa rupayaa bhee.",control
+02,बैंक में पैसे जमा करना,6,B,"एक मिनट, हम चेक करके पर्ची काट देते हैं।","एक मिनट, हम चेक करके पर्ची काट देते हैं।","ek minute, ham chek karke parchi kaat dete hain.",control
+02,बैंक में पैसे जमा करना,7,A,जमा करने पर कुछ चार्ज लगेगा का?,जमा करमा पर कछू चार्ज लगेगा का?,jamaa karmaa par kachhuu charge lagega kaa?,"F10,F12"
+02,बैंक में पैसे जमा करना,8,B,"नइखे साहब, नकद जमा पर कोई चार्ज नइखे। पर्ची ले लीजिए।","नइखे साहब, नकद जमा पर कोई चार्ज नइखे। पर्ची ले लीजिए।","naike saahab, nakad jamaa par koiee charge naike. parchi le leejiye.",F10
+03,ट्रेन में सहयात्री से बात,1,A,"भाई साहब, यह सीट पर कोई बैठा है का?","भाई साहब, ई सीट पर कोई बैठा है का?","bhaai saahab, ee seat par koiee baithaa hai kaa?","F10,F20"
+03,ट्रेन में सहयात्री से बात,2,B,"नइखे, खाली है। बैठ जाइए, कोई नइखे।","नइखे, खाली है। बैठ जाइए, कोई नइखे।","naike, khaalee hai. baith jaaiye, koiee naike.",F10
+03,ट्रेन में सहयात्री से बात,3,A,"शुक्रिया। अगला स्टेशन कब आएगा, पता है?","शुक्रिया। अगला स्टेशन कब आएगा, पता है?","shukriyaa. aglaa station kab aayega, pataa hai?",control
+03,ट्रेन में सहयात्री से बात,4,B,आधा घंटा बाद आएगा। आप कहाँ उतरेंगे?,आधा घंटा बाद आएगा। तो कहई उतरब?,aadhaa ghantaa baad aayega. to kahee utarab?,"F10,F9"
+03,ट्रेन में सहयात्री से बात,5,A,हम पटना में उतरेंगे। आप किधर जा रहे हैं?,हम पटना में उतरब। तो किधर जा रहा है?,ham patnaa mein utarab. to kidhar jaa rahaa hai?,"F8,F10,F9"
+03,ट्रेन में सहयात्री से बात,6,B,"हम भी पटना जा रहा हैं, ऑफिस के काम से।","हम भी पटना जा रहा हैं, ऑफिस के काम से।","ham bhee patnaa jaa rahaa hain, office ke kaam se.",F8
+03,ट्रेन में सहयात्री से बात,7,A,"ट्रेन आज देर से चली है, काहे का पता नइखे।","ट्रेन आज देर से चली है, काहे का पता नइखे।","train aaj der se chali hai, kaahe kaa pataa naike.",F10
+03,ट्रेन में सहयात्री से बात,8,B,चलते-चलते पता चलेगा। गर्मी बहुत है ना?,चलते-चलते पता चलेगा। गर्मी बहुत है ना?,chalte-chalte pataa chalega. garmi bahut hai naa?,control
+04,बच्चे को डाँटते हुए,1,A,"ई का कर रहा है? देखो, किताब सब जमीन पर फेंक दी।","ई का कर रहा है? देखो, किताब सब जमीन पर फेंक दिया।","ee kaa kar rahaa hai? dekho, kitaab sab jameen par phenk diyaa.","F10,F20,F12"
+04,बच्चे को डाँटते हुए,2,B,"माँ, हम खेल रहा था। अभी साफ कर दूँगा।","माँ, हम खेल रहा था। अभी साफ कर दूँ।","maa, ham khel rahaa thaa. abhii saaf kar doon.",F8
+04,बच्चे को डाँटते हुए,3,A,"पहले पढ़ाई, फिर खेल। रोज ई ही बहाना बनाता है।","पहले पढ़ाई, फिर खेल। रोज ई ही बहाना बनाता है।","pehle padhaaii, phir khel. roj ee hee bahaanaa banaataa hai.",F20
+04,बच्चे को डाँटते हुए,4,B,"माँ, स्कूल से आए ही थक गया था। दो मिनट आराम कर लेता।","माँ, स्कूल से आए ही थक गया था। दुइ मिनट आराम कर लेता।","maa, school se aaye hee thak gayaa thaa. dui minute aaraam kar letaa.",F8
+04,बच्चे को डाँटते हुए,5,A,"ठीक है, आराम कर लिया। अब उठो और हाथ मुँह धोओ।","ठीक है, आराम कर लिया। अब उठो आ हाथ मुँह धोओ।","theek hai, aaraam kar liyaa. ab utho aa haath munh dhoo.",control
+04,बच्चे को डाँटते हुए,6,B,"माँ, खाना का बना है आज?","माँ, खाना का बना है आज?","maa, khaanaa kaa banaa hai aaj?",F10
+04,बच्चे को डाँटते हुए,7,A,"दाल और भात बना है। पहले पढ़ाई कर, फिर खाना खाएँगे।","दाल आ भात बना है। पहले पढ़ाई कर, फिर खाना खाब।","daal aa bhaat banaa hai. pehle padhaaii kar, phir khaanaa khaab.",F10
+04,बच्चे को डाँटते हुए,8,B,"चलो, सुनता हूँ आपकी। पढ़ाई करता हूँ।","चलो, सुनता हूँ तोहार। पढ़ाई करता हूँ।","chalo, sunttaa hoon tohaar. padhaaii karta hoon.",F9
+05,पुलिस से पूछताछ,1,A,आपका नाम का है और घर कहाँ है?,तोहार नाम का है आ घर कहई है?,tohaar naam kaa hai aa ghar kahee hai?,"F10,F9"
+05,पुलिस से पूछताछ,2,B,"साहब, हमारा नाम रामू यादव है, घर राजीव नगर में।","साहब, हमारा नाम रामू यादव है, घर राजीव नगर में।","saahab, hamaaraa naam raamoo yadav hai, ghar rajeev nagar mein.",F8
+05,पुलिस से पूछताछ,3,A,"कल रात मोहल्ले में क्या हुआ, आपने देखा?","कल रात मोहल्ला में का हुआ, तूने देखा?","kal raat mohalla mein kaa huaa, toone dekhaa?","F10,F14"
+05,पुलिस से पूछताछ,4,B,"साहब, हम तो भोर में पता चला कि दुकान का ताला टूटा है।","साहब, हम तो भोर में पता चला कि दुकान का ताला टूटा है।","saahab, ham to bhor mein pataa chalaa ki dukaan kaa taalaa tuutaa hai.",F10
+05,पुलिस से पूछताछ,5,A,कितना सामान गया है और कौन-कौन था वहाँ?,कय सामान गया है आ के-के रहा ऊँ?,kay saamaan gayaa hai aa ke-ke rahaa oon?,"F10,F12,F20"
+05,पुलिस से पूछताछ,6,B,एक रेडियो और दो सौ रुपया गया। बाकी कछू नइखे।,एक रेडियो आ दुइ सौ रुपया गया। बाकी कछू नइखे।,ek radio aa dui sau rupayaa gayaa. baaki kachhuu naike.,"F10,F12"
+05,पुलिस से पूछताछ,7,A,किसी पर शक है का? आस-पड़ोस का कोई?,कइसन पर शक है का? आस-पड़ोस का कोई?,kaisan par shak hai kaa? aas-pados kaa koiee?,F10
+05,पुलिस से पूछताछ,8,B,"साहब, शक तो नइखे, पर दो-चार अनजान चेहरा उस दिन घूम रहा था।","साहब, शक तो नइखे, पर दुइ-चार अनजान चेहरा ऊ दिन घूम रहा था।","saahab, shak to naike, par dui-chaar anjaan chehraa oo din ghuum rahaa thaa.","F10,F20"
+06,नाई की दुकान पर,1,A,"भाई, बाल काटना है। कितना लगेगा?","भाई, बाल काटना है। कय लगेगा?","bhaai, baal kaatnaa hai. kay lagega?",F10
+06,नाई की दुकान पर,2,B,"साहब, पचास रुपया, शेव भी करना हो तो सत्तर।","साहब, पचास रुपया, शेव भी करना हो तो सत्तर।","saahab, pachaas rupayaa, shave bhee karnaa ho to sattar.",F1
+06,नाई की दुकान पर,3,A,पचास बहुत ज्यादा है। पहले तो चालीस लेते थे।,पचास बहुत ज्यादा है। परछा तो चालीस लेते थे।,pachaas bahut zyaadaa hai. parchhaa to chaalis lete the.,F10
+06,नाई की दुकान पर,4,B,"दाल-चीनी भी महँगा हो गया साहब। चलो, चालीस में ही काट देता हूँ।","दाल-चीनी भी महँगा हो गया साहब। चलो, चालीस में ही काट देता हूँ।","daal-cheeni bhee mehngaa ho gayaa saahab. chalo, chaalis mein hee kaat detaa hoon.",control
+06,नाई की दुकान पर,5,A,"चलो ठीक है। बाल छोटा कर दो, ऊपर थोड़ा छोड़ देना।","चलो ठीक है। बाल छोटा कर दो, ऊपर थोड़ा छोड़ देना।","chalo theek hai. baal chhotaa kar do, oopar thodaa chhod denaa.",control
+06,नाई की दुकान पर,6,B,"जैसा आप कहें। आइए, कुर्सी पर बैठ जाइए।","जैसा तो कहब। आइए, कुर्सी पर बैठ जाइए।","jaisaa to kahab. aaiye, kursi par baith jaaiye.",F9
+06,नाई की दुकान पर,7,A,"आज सांझ को किसी के घर जाना है, इसलिए बढ़िया करना।","आज सांझ को कइसन के घर जाना है, इसलिए बढ़िया करना।","aaj saanjh ko kaisan ke ghar jaanaa hai, isliye badhiyaa karnaa.",F10
+06,नाई की दुकान पर,8,B,"चिंता मत करिए, बढ़िया बना देब। आप देखते जाइए।","चिंता मत करिए, बढ़िया बना देब। तो देखते जाइए।","chintaa mat kariye, badhiyaa banaa deb. to dekhate jaaiye.","F9,F10"
+07,दर्जी से कपड़ा सिलवाना,1,A,"दर्जी साहब, यह कपड़ा सिलना है। कितने दिन में तैयार होगा?","दर्जी साहब, ई कपड़ा सिलना है। कय दिन में तैयार होगा?","darji saahab, ee kapdaa silnaa hai. kay din mein taiyaar hogaa?","F10,F20"
+07,दर्जी से कपड़ा सिलवाना,2,B,चार दिन में तैयार हो जाएगा। नाप दे दीजिए।,चार दिन में तैयार हो जाएगा। नाप दे दीजिए।,chaar din mein taiyaar ho jaayega. naap de deejiye.,F12
+07,दर्जी से कपड़ा सिलवाना,3,A,नाप तो आपके पास ही लिखा है। वही पुराना नाप ले लो।,नाप तो तोहार पास ही लिखा है। ऊही पुराना नाप ले लो।,naap to tohaar paas hee likhaa hai. oohee puraanaa naap le lo.,"F9,F20"
+07,दर्जी से कपड़ा सिलवाना,4,B,"ठीक है, वही नाप रखता हूँ। कॉलर कैसा बनाऊँ?","ठीक है, ऊही नाप रखता हूँ। कॉलर कइसन बनाऊँ?","theek hai, oohee naap rakhtaa hoon. collar kaisan banaaun?",F10
+07,दर्जी से कपड़ा सिलवाना,5,A,गोल कॉलर बना दो और बटन पीछे लगा दो।,गोल कॉलर बना दो आ बटन पीछे लगा दो।,gol collar banaa do aa button peechhe lagaa do.,control
+07,दर्जी से कपड़ा सिलवाना,6,B,मजदूरी साठ रुपया लगेगा। कपड़ा कटाकर दे दीजिए।,मजदूरी साठ रुपया लगेगा। कपड़ा कटाकर दे दीजिए।,majdoori saath rupayaa lagega. kapdaa kataakar de deejiye.,F12
+07,दर्जी से कपड़ा सिलवाना,7,A,"साठ ज्यादा है। पचास में तय करो, दोपहर तक कपड़ा दे दूँगा।","साठ ज्यादा है। पचास में तय करो, दोपहर तक कपड़ा देब।","saath zyaadaa hai. pachaas mein tay karo, dopahar tak kapdaa deb.","F10,F8"
+07,दर्जी से कपड़ा सिलवाना,8,B,"चलो पचास में ठीक। कपड़ा लाइए, हम नाप लेते हैं।","चलो पचास में ठीक। कपड़ा लाइए, हम नाप लेते हैं।","chalo pachaas mein theek. kapdaa laaiye, ham naap lete hain.",F8
+08,मंदिर में पुजारी से बात,1,A,"पंडित जी, मंदिर में आज का पूजा-पाठ कब से शुरू होगा?","पंडित जी, मंदिर में आज का पूजा-पाठ कब से शुरू होगा?","pandit jee, mandir mein aaj kaa poojaa-paath kab se shuruu hogaa?",F12
+08,मंदिर में पुजारी से बात,2,B,सांझ को सात बजे से आरती होगी। आप समय पर आ जाइए।,सांझ को सात बजे से आरती होगी। तो समय पर आ जाइए।,saanjh ko saat baje se aarti hogee. to samay par aa jaaiye.,"F9,F10"
+08,मंदिर में पुजारी से बात,3,A,"हमारा बेटा की परीक्षा है। मनोकामना पूरी हो, ऐसा विधि से बता दीजिए।","हमारा बेटा की परीक्षा है। मनोकामना पूरी हो, ऐसा विधि से बता दीजिए।","hamaaraa betaa kee pareekshaa hai. manokaamnaa poori ho, aisaa vidhi se bataa deejiye.",F8
+08,मंदिर में पुजारी से बात,4,B,शनिवार को तेल चढ़ाइए और रोज सुबह सूरज को जल दीजिए।,शनिवार को तेल चढ़ाइए आ रोज भोर सूरज को जल दीजिए।,shanivaar ko tel chadhaaiye aa roj bhor sooraj ko jal deejiye.,F10
+08,मंदिर में पुजारी से बात,5,A,हल्दी और चने की दाल भी चढ़ाएँ का?,हल्दी आ चने की दाल भी चढ़ाएँ का?,haldi aa chane kee daal bhee chadhaayen kaa?,F10
+08,मंदिर में पुजारी से बात,6,B,"चढ़ाइए। यह सब शुभ फल देता है। मन शुद्ध रखिए, बस।","चढ़ाइए। ई सब शुभ फल देता है। मन शुद्ध रखिए, बस।","chadhaaiye. ee sab shubh phal detaa hai. man shuddh rakhiye, bas.",F20
+08,मंदिर में पुजारी से बात,7,A,आरती के बाद प्रसाद मिलेगा का?,आरती के बाद प्रसाद मिलेगा का?,aarti ke baad prasaad milegaa kaa?,F10
+08,मंदिर में पुजारी से बात,8,B,"मिलेगा। आप दो लोग रुक जाइए, हम प्रसाद लाते हैं।","मिलेगा। तो दुइ जन रुक जाइए, हम प्रसाद लाते हैं।","milegaa. to dui jan ruk jaaiye, ham prasaad laate hain.","F9,F12,F8"
+09,मकान मालिक से किराया,1,A,"मालिक, इस महीने का किराया अभी नइखे दे पाया।","मालिक, ई महीना का किराया अभी नइखे दे पाया।","maalik, ee mahinaa kaa kiraayaa abhii naike de paayaa.","F10,F20"
+09,मकान मालिक से किराया,2,B,काहे? पिछले महीने भी तो देर से दिया था।,काहे? पिछला महीना भी तो देर से दिया था।,kaahe? pichhlaa mahinaa bhee to der se diyaa thaa.,"F10,F12"
+09,मकान मालिक से किराया,3,A,"काम बंद हो गया था, इसलिए देर हुई। अगले हफ्ते दे दूँगा।","काम बंद हो गया था, इसलिए देर हुई। अगला हफ्ता देब।","kaam band ho gayaa thaa, isliye der hui. aglaa haftaa deb.","F8,F12"
+09,मकान मालिक से किराया,4,B,"ठीक है, पर चार सौ रुपया बाकी भी है। वह भी देना होगा।","ठीक है, पर चार सौ रुपया बाकी भी है। ऊ भी देना होगा।","theek hai, par chaar sau rupayaa baaki bhee hai. oo bhee denaa hogaa.",F20
+09,मकान मालिक से किराया,5,A,हम भूलते नइखे। हफ्ते भर में सब दे देंगे।,हम भूलते नइखे। हफ्ता भर में सब देब।,ham bhoolte naike. haftaa bhar mein sab deb.,"F10,F8"
+09,मकान मालिक से किराया,6,B,"देखो, घर का किराया समय पर चाहिए। दूसरा रहने वाला भी खड़ा है।","देखो, घर का किराया समय पर चाहिए। दूसरा रहे वाला भी खड़ा है।","dekho, ghar kaa kiraayaa samay par chaahiye. doosraa rahe waalaa bhee khadaa hai.",F12
+09,मकान मालिक से किराया,7,A,"मालिक, हम पाँच साल से रह रहा हैं। किराया कभी नइखे रोका।","मालिक, हम पाँच साल से रह रहा हैं। किराया कभी नइखे रोका।","maalik, ham paanch saal se rah rahaa hain. kiraayaa kabhee naike rokaa.","F8,F10"
+09,मकान मालिक से किराया,8,B,"जानता हूँ। चलो, हफ्ते में दे दीजिए, बात यहीं खत्म।","जानता हूँ। चलो, हफ्ता में दे दीजिए, बात ईयाँ खत्म।","jaantaa hoon. chalo, haftaa mein de deejiye, baat iiyaan khatm.",F10
+10,परीक्षा के बाद दोस्तों की बात,1,A,"अरे, का पेपर था! गणित का सवाल कइसन कइसन आया, पता भी नइखे।","अरे, का पेपर था! गणित का सवाल कइसन कइसन आया, पता भी नइखे।","are, kaa paper thaa! ganit kaa sawaal kaisan kaisan aayaa, pataa bhee naike.",F10
+10,परीक्षा के बाद दोस्तों की बात,2,B,"हाँ भाई, हम भी फंस गया। तीसरा सवाल ही नइखे बना।","हाँ भाई, हम भी फंस गया। तीसरा सवाल ही नइखे बना।","haan bhaai, ham bhee phans gayaa. teesraa sawaal hee naike banaa.","F8,F10"
+10,परीक्षा के बाद दोस्तों की बात,3,A,कितना बना तोहार? मेरा तो साठ नंबर के आस-पास होगा।,कय बना तोहार? हमारा तो साठ नंबर के आस-पास होगा।,kay banaa tohaar? hamaaraa to saath number ke aas-paas hogaa.,"F10,F9,F8"
+10,परीक्षा के बाद दोस्तों की बात,4,B,हमारा भी कुछ ऐसा ही। अब नतीजा देखकर कुछ कहेंगे।,हमारा भी कुछ ऐसा ही। अब नतीजा देखकर कुछ कहब।,hamaaraa bhee kuchh aisaa hee. ab nateeja dekhakar kuchh kahab.,F8
+10,परीक्षा के बाद दोस्तों की बात,5,A,कब तक नतीजा आएगा?,कब तक नतीजा आएगा?,kab tak nateeja aayega?,control
+10,परीक्षा के बाद दोस्तों की बात,6,B,महीना भर बाद। अब सांझ को चाय पीकर घर चलें?,महीना भर बाद। अब सांझ को चाय पीकर घर चलब?,mahinaa bhar baad. ab saanjh ko chaay peekar ghar chalab?,"F10,F8"
+10,परीक्षा के बाद दोस्तों की बात,7,A,"चलो, चाय की दुकान चलते हैं। वहीं बैठकर पढ़ाई भी कर लेंगे।","चलो, चाय की दुकान चलते हैं। ऊँ बैठकर पढ़ाई भी करब।","chalo, chaay kee dukaan chalte hain. oon baithakar padhaaii bhee karab.",F20
+10,परीक्षा के बाद दोस्तों की बात,8,B,"हाँ, साथ में पढ़ेंगे तो समझ भी आएगा।","हाँ, साथ में पढ़ब तो समझ भी आएगा।","haan, saath mein padhab to samajh bhee aayega.","F12,F8"
+11,बीमार दोस्त से हाल-पूछना,1,A,"अरे, सुना बीमार पड़ गया? अब कइसन तबीयत है?","अरे, सुना बीमार पड़ गया? अब कइसन तबीयत है?","are, sunaa beemaar pad gayaa? ab kaisan tabiyat hai?",F10
+11,बीमार दोस्त से हाल-पूछना,2,B,"हाँ भाई, बुखार और सिरदर्द हो गया था। अब थोड़ा ठीक है।","हाँ भाई, बुखार आ माथा दर्द हो गया था। अब थोड़ा ठीक है।","haan bhaai, bukhaar aa maathaa dard ho gayaa thaa. ab thodaa theek hai.",F10
+11,बीमार दोस्त से हाल-पूछना,3,A,डॉक्टर को दिखाया था का? दवा ली या नइखे?,डॉक्टर को दिखाया था का? दवा ली या नइखे?,doctor ko dikhaayaa thaa kaa? davaa lee yaa naike?,F10
+11,बीमार दोस्त से हाल-पूछना,4,B,"हाँ, डॉक्टर से दवा ले लिया। अब आराम है थोड़ा।","हाँ, डॉक्टर से दवा ले लिया। अब आराम है थोड़ा।","haan, doctor se davaa le liyaa. ab aaraam hai thodaa.",F8
+11,बीमार दोस्त से हाल-पूछना,5,A,खाना खा रहा है का? कुछ भी चाहिए तो बताना।,खाना खा रहा है का? कछू चाहिए तो बताना।,khaanaa khaa rahaa hai kaa? kachhuu chaahiye to bataanaa.,F10
+11,बीमार दोस्त से हाल-पूछना,6,B,"नइखे भाई, खाना थोड़ा ही खाता हूँ। चाय चाहिए हो तो।","नइखे भाई, खाना थोड़ा ही खाता हूँ। चाय चाहिए हो तो।","naike bhaai, khaanaa thodaa hee khaataa hoon. chaay chaahiye ho to.",F10
+11,बीमार दोस्त से हाल-पूछना,7,A,"चाय हम बनाकर लाएँगे। तू चिंता मत कर, जल्दी ठीक हो जा।","चाय हम बनाकर लाब। तो चिंता मत कर, जल्दी ठीक हो जा।","chaay ham banaakar laab. to chintaa mat kar, jaldi theek ho jaa.","F8,F10"
+11,बीमार दोस्त से हाल-पूछना,8,B,धन्यवाद भाई। तुम्हारी चिंता ही बहुत है।,धन्यवाद भाई। तोहार चिंता ही बहुत है।,dhanyavaad bhaai. tohaar chintaa hee bahut hai.,F9
+12,मोबाइल खरीदने दुकान पर,1,A,"भाई, अच्छा सा मोबाइल दिखाओ। कय का है?","भाई, बढ़िया सा मोबाइल दिखाओ। कय का है?","bhaai, badhiyaa saa mobile dikhaao. kay kaa hai?",F10
+12,मोबाइल खरीदने दुकान पर,2,B,"साहब, यह वाला पंद्रह हजार का है। कैमरा भी बढ़िया है।","साहब, ई वाला पंद्रह हजार का है। कैमरा भी बढ़िया है।","saahab, ee waalaa pandrah hajaar kaa hai. camera bhee badhiyaa hai.",F20
+12,मोबाइल खरीदने दुकान पर,3,A,पंद्रह हजार ज्यादा है। इससे कम में कुछ है का?,पंद्रह हजार ज्यादा है। इससे कम में कछू है का?,pandrah hajaar zyaadaa hai. isse kam mein kachhuu hai kaa?,F10
+12,मोबाइल खरीदने दुकान पर,4,B,"है, बारह हजार का भी है। पर कैमरा उतना अच्छा नइखे।","है, बारह हजार का भी है। पर कैमरा उतना बढ़िया नइखे।","hai, baarah hajaar kaa bhee hai. par camera utnaa badhiyaa naike.",F10
+12,मोबाइल खरीदने दुकान पर,5,A,चलो बारह वाला दिखाओ। बैटरी कइसन चलता है?,चलो बारह वाला दिखाओ। बैटरी कइसन चलता है?,chalo baarah waalaa dikhaao. battery kaisan chaltaa hai?,F10
+12,मोबाइल खरीदने दुकान पर,6,B,पूरा दिन आराम से चलेगा। चार्जिंग भी फटाफट हो जाएगा।,पूरा दिन आराम से चलेगा। चार्जिंग भी फटाफट हो जाएगा।,pooraa din aaraam se chalega. charging bhee fataafat ho jaayega.,F12
+12,मोबाइल खरीदने दुकान पर,7,A,"ठीक है, बारह वाला दे दो। कवर और स्क्रीन गार्ड भी साथ में।","ठीक है, बारह वाला दे दो। कवर आ स्क्रीन गार्ड भी साथ में।","theek hai, baarah waalaa de do. cover aa screen guard bhee saath mein.",control
+12,मोबाइल खरीदने दुकान पर,8,B,"देता हूँ, नकद देंगे या कार्ड से?","देता हूँ, नकद देब या कार्ड से?","detaa hoon, nakad deb yaa card se?",F10

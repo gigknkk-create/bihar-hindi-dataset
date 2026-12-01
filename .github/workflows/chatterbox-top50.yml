@@ -1,0 +1,45 @@
+name: Generate Top 50 Hindi Pronunciation Drills (Chatterbox)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chatterbox-top50-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install system deps and CPU PyTorch + Chatterbox
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg libsndfile1
+          python -m pip install --upgrade pip
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install chatterbox-tts soundfile
+
+      - name: Generate shard ${{ matrix.shard }} MP3s
+        run: python scripts/gen_chatterbox_batch.py --shard ${{ matrix.shard }} --num-shards 5
+
+      - name: Upload shard MP3s
+        uses: actions/upload-artifact@v7
+        with:
+          name: chatterbox-drills-shard-${{ matrix.shard }}
+          path: audio/drills/*.mp3
+          if-no-files-found: error
